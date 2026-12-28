@@ -1,4 +1,5 @@
 """Streamlit app: streamlit run app/app.py"""
+# & "C:\Users\acer\AppData\Local\Programs\Python\Python312\python.exe" train.py
 from pathlib import Path
 
 import cv2
