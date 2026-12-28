@@ -3,8 +3,6 @@
 Detects faces with a Haar cascade and classifies each as angry, happy, neutral or sad.
 
 ## Run
-Use Python 3.10 to 3.13.
-
     pip install -r requirements.txt
     streamlit run app/app.py
 
@@ -31,5 +29,3 @@ capped at 800, and each class split 80/20.
 Test accuracy is about 70% (macro F1 0.59). Happy and neutral work reasonably;
 angry is weak and sad is poor, mainly because there are few examples.
 The split is by image, not by person, so accuracy on new people may be lower.
-No separate validation set is used; add one before tuning settings.
-See results.txt for the full report.
