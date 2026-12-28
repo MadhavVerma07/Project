@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+       angry      0.395     0.698     0.504        43
+       happy      0.860     0.694     0.768       160
+     neutral      0.726     0.713     0.719       160
+         sad      0.250     0.259     0.255        27
+
+    accuracy                          0.672       390
+   macro avg      0.558     0.591     0.562       390
+weighted avg      0.712     0.672     0.683       390
+
+Confusion matrix (rows=true, columns=predicted), order ['angry', 'happy', 'neutral', 'sad']
+[[ 30   2   9   2]
+ [ 15 111  26   8]
+ [ 25  10 114  11]
+ [  6   6   8   7]]
