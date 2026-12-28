@@ -1,8 +1,4 @@
-"""Build dataset/train and dataset/test from github.com/muxspace/facial_expressions.
 
-Usage: git clone https://github.com/muxspace/facial_expressions fx
-       python prepare_data.py fx
-"""
 import csv
 import hashlib
 import random
